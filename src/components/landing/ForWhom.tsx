@@ -31,13 +31,13 @@ export function ForWhom() {
 
     return (
         <>
-            <section className="relative w-full pb-10 overflow-hidden text-white pt-12 md:pt-20 bg-gradient-to-br from-pink-500 via-red-500 to-orange-500">
+            <section className="relative w-full pb-10 overflow-hidden text-white pt-12 md:pt-16 bg-gradient-to-br from-pink-500 via-red-500 to-orange-500">
               <div className="relative container mx-auto px-4 text-center z-10">
                 <h1 className="text-4xl md:text-6xl font-extrabold uppercase tracking-tighter text-white font-montserrat" style={{ letterSpacing: '-0.9px', lineHeight: '1.1' }}>
                   <span className="bg-green-500 text-white px-2 rounded">ESPERE! A SUA COMPRA ESTÁ INCOMPLETA.</span>
                 </h1>
                 <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90">
-                Leve o seu projeto para outro nível com o PACOTE DE ARTES EXTRAS. Um conjunto exclusivo de artes prontas para usar, organizadas por temas, criadas para facilitar a sua produção, poupar tempo e aumentar as suas vendas.
+                Leve o seu projeto para <strong>outro nível</strong> com o <strong>PACOTE DE ARTES EXTRAS</strong>. Um conjunto exclusivo de <strong>artes prontas para usar</strong>, organizadas por temas, criadas para <strong>facilitar a sua produção</strong>, <strong>poupar tempo</strong> e <strong>aumentar as suas vendas</strong>.
                 </p>
                 <div className="mt-6 flex justify-center">
                     <div className="w-full max-w-lg">
@@ -55,7 +55,7 @@ export function ForWhom() {
                  <div className="mt-6">
                     <a href="#plans" className="inline-block">
                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white font-bold text-lg md:text-xl h-auto py-3 px-6 md:py-4 md:px-10 rounded-lg shadow-lg animate-pulse-green whitespace-normal text-center leading-tight">
-                            SIM! QUERO ADICIONAR O PACOTE DE ARTES EXTRAS AO MEU PEDIDO POR APENAS €14,90
+                            SIM! QUERO ADICIONAR O PACOTE DE ARTES EXTRAS AO MEU PEDIDO POR APENAS €17
                         </Button>
                     </a>
                 </div>

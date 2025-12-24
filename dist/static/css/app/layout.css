@@ -2851,6 +2851,10 @@ video {
     padding-top: 5rem;
   }
 
+  .md\:pt-16 {
+    padding-top: 4rem;
+  }
+
   .md\:text-left {
     text-align: left;
   }
