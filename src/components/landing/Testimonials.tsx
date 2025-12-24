@@ -4,17 +4,17 @@ import imageData from '@/app/lib/placeholder-images.json';
 const testimonials = [
   {
     image: imageData.testimonial1,
-    text: "Vendi 20 caixinhas no fim de semana — recuperei o investimento logo na primeira encomenda.",
+    text: "Estas artes pouparam-me imenso tempo. Agora tenho sempre opções prontas para mostrar às clientes.",
     name: "Ana P.",
   },
   {
     image: imageData.testimonial2,
-    text: "As medidas certas mudaram tudo. Agora aceito encomendas grandes sem medo de errar!",
+    text: "Consegui aumentar o valor das encomendas só por ter mais variedade de estampas.",
     name: "Mariana F.",
   },
     {
     image: imageData.testimonial3,
-    text: "Simples, rápido e com um acabamento que parece de loja. As minhas clientes adoram.",
+    text: "Prático, organizado e muito profissional. Recomendo mesmo.",
     name: "Sofia R.",
   },
 ];

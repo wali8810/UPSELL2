@@ -2,20 +2,20 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqItems = [
   {
-    question: "Quanto tempo demoro a aprender?",
-    answer: "Pode começar a aplicar o método e a ver resultados nas primeiras 24 a 48 horas. O curso é muito direto."
+    question: "As artes são digitais?",
+    answer: "Sim, o acesso é digital e imediato após a confirmação da compra."
   },
   {
-    question: "Preciso de máquinas ou materiais caros?",
-    answer: "Não. Só vai precisar de tesoura, régua, cola e cartão ou tecido. O investimento em material é muito baixo."
+    question: "Posso usar em vários trabalhos?",
+    answer: "Sim, o uso é ilimitado. Pode usar as artes em todos os seus projetos, quantas vezes quiser."
   },
   {
-    question: "E se eu não gostar do curso?",
-    answer: "Tem 30 dias de garantia incondicional. Se não ficar satisfeita por qualquer motivo, devolvemos 100% do seu dinheiro, sem perguntas."
+    question: "Funciona com o curso/método principal?",
+    answer: "Sim, este pacote foi criado para complementar perfeitamente o método que já adquiriu."
   },
   {
     question: "O acesso é vitalício?",
-    answer: "Sim! Paga uma vez e tem acesso para sempre, incluindo todas as futuras atualizações do curso."
+    answer: "Sim! Paga uma vez e tem acesso para sempre, incluindo todas as futuras atualizações do pacote."
   }
 ];
 

@@ -6,23 +6,23 @@ import imageData from '@/app/lib/placeholder-images.json';
 const whatYouGetItems = [
     {
         icon: "✅",
-        title: "TRANSFORMAR",
-        description: "cartão e tecido em Caixas de Luxo para eventos (casamentos, batizados) que as clientes pagam centenas de euros para ter."
+        title: "Poupe horas",
+        description: "de criação com artes já prontas e organizadas por temas populares."
     },
     {
         icon: "✅",
-        title: "DOMINAR",
-        description: "o \"Método das 3 Peças\" para produzir caixas perfeitas em tempo recorde, sem desperdício de material (o maior inimigo do lucro)."
+        title: "Tenha mais variedade",
+        description: "para oferecer às suas clientes e aumentar o valor percebido dos seus produtos."
     },
     {
         icon: "✅",
-        title: "OBTER LUCROS REAIS",
-        description: "de até 312%, criando produtos que custam menos de €1 para fazer e são vendidos por €3, €4 ou mais."
+        title: "Trabalhe com temas",
+        description: "que vendem o ano inteiro, de épocas festivas a nichos específicos."
     },
     {
         icon: "✅",
-        title: "CONSTRUIR UM RENDIMENTO EXTRA SÓLIDO",
-        description: "a partir da sua mesa da cozinha, com a flexibilidade de trabalhar quando quiser e receber encomendas que pagam as suas contas."
+        title: "Produza mais e lucre mais",
+        description: "com um fluxo de trabalho otimizado e personalização rápida para encomendas sob medida."
     }
 ]
 
@@ -37,7 +37,7 @@ export function ForWhom() {
                   <span className="bg-green-500 text-white px-2 rounded">ESPERE! A SUA COMPRA ESTÁ INCOMPLETA.</span>
                 </h1>
                 <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto text-white/90">
-                Transforme o que acabou de adquirir na sua maior fonte de lucro. Adicione o meu método completo e validado para <span className="bg-green-500 text-white px-1 rounded-sm">criar caixas que vendem em 48h por um pagamento único de €17</span>.
+                Leve o seu projeto para outro nível com o PACOTE DE ARTES EXTRAS. Um conjunto exclusivo de artes prontas para usar, organizadas por temas, criadas para facilitar a sua produção, poupar tempo e aumentar as suas vendas.
                 </p>
                 <div className="mt-6 flex justify-center">
                     <div className="w-full max-w-lg">
@@ -55,7 +55,7 @@ export function ForWhom() {
                  <div className="mt-6">
                     <a href="#plans" className="inline-block">
                         <Button size="lg" className="bg-green-500 hover:bg-green-600 text-white font-bold text-lg md:text-xl h-auto py-3 px-6 md:py-4 md:px-10 rounded-lg shadow-lg animate-pulse-green whitespace-normal text-center leading-tight">
-                            SIM! QUERO ADICIONAR O MÉTODO COMPLETO AO MEU PEDIDO POR APENAS €17!
+                            SIM! QUERO ADICIONAR O PACOTE DE ARTES EXTRAS AO MEU PEDIDO POR APENAS €14,90
                         </Button>
                     </a>
                 </div>
@@ -66,7 +66,7 @@ export function ForWhom() {
                 <div className="container mx-auto px-4">
                     <div className="max-w-4xl mx-auto text-center">
                         <h2 className="text-2xl md:text-3xl font-extrabold mb-8 uppercase tracking-wide">
-                           Isto é exatamente o que vai conseguir fazer nos próximos dias (sem precisar de experiência, ateliê ou máquinas caras):
+                           Isto é exatamente o que vai conseguir fazer nos próximos minutos com este pacote:
                         </h2>
 
                         <div className="text-left space-y-6 mb-8 max-w-2xl mx-auto">
