@@ -47,19 +47,5 @@
     "width": 500,
     "height": 500,
     "hint": "digital art example"
-  },
-  "creation3": {
-    "src": "https://i.imgur.com/kDOdRMi.png",
-    "alt": "Caixa artesanal com acabamento fino",
-    "width": 500,
-    "height": 500,
-    "hint": "handmade craft box"
-  },
-  "creation4": {
-    "src": "https://i.imgur.com/0jt4Ffm.png",
-    "alt": "Conjunto de caixas decorativas",
-    "width": 500,
-    "height": 500,
-    "hint": "decorative box set"
   }
 }

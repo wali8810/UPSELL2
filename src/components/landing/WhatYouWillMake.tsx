@@ -15,19 +15,9 @@ import Autoplay from "embla-carousel-autoplay"
 const creations = [
   {
     image: imageData.creation1,
-    caption: "Criar caixas que valem €15 ou mais.",
   },
   {
     image: imageData.creation2,
-    caption: "Dominar um acabamento perfeito e profissional.",
-  },
-  {
-    image: imageData.creation3,
-    caption: "Produzir em série sem perder a qualidade.",
-  },
-  {
-    image: imageData.creation4,
-    caption: "Vender para casamentos, eventos e empresas.",
   },
 ];
 
