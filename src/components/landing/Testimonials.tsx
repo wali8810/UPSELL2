@@ -5,17 +5,17 @@ const testimonials = [
   {
     image: imageData.testimonial1,
     text: "Estas artes pouparam-me imenso tempo. Agora tenho sempre opções prontas para mostrar às clientes.",
-    name: "Ana P.",
+    name: "Catarina S.",
   },
   {
     image: imageData.testimonial2,
     text: "Consegui aumentar o valor das encomendas só por ter mais variedade de estampas.",
-    name: "Mariana F.",
+    name: "Beatriz L.",
   },
     {
     image: imageData.testimonial3,
     text: "Prático, organizado e muito profissional. Recomendo mesmo.",
-    name: "Sofia R.",
+    name: "Marta G.",
   },
 ];
 
